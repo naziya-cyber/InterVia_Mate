@@ -1,0 +1,3 @@
+mongodb+srv://nazia-interview-ai:usebls8sda49dRmn@interview-ai-cluster.wklwbf9.mongodb.net/inteview-master
+
+

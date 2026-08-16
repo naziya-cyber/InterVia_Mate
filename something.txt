@@ -1,0 +1,24 @@
+"./src/file name"  //? this single dot means same folder ke andar
+"../" means is same folder ke bahar nikal kar koi or dusre folder m h 
+
+
+here we are using 4 layer architechture 
+
+UI -> user ko kiya dikhega 
+=> components 
+=> pages
+
+
+
+HOOK -> for managing state and api laye
+=> hooks
+
+
+State => user ka data store karte hai 
+=> auth.context.js
+=> ai.context.js
+
+
+Api -> for communicate with backend 
+=> services 
+    => auth.api.js
